@@ -19,6 +19,16 @@ where one exists (`merge-decisions D1`, a ho, etc.).
 
 ---
 
+## 2026-11-28 — one index-maintenance skill
+
+### Drop the `.github/skills/` index-maintenance skill — kind: removed
+
+`.github/skills/ho-tool-index-maintenance/SKILL.md` was a separately written, VS Code-format
+version of `skills/ho-tool-index-maintenance/SKILL.md`, kept in step by hand. No host in use
+reads it. `skills/ho-tool-index-maintenance/` is now the only copy.
+
+---
+
 ## 2026-11-23 — changes are made in worktrees
 
 ### Keep the live main checkout clean — kind: added
