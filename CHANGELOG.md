@@ -29,6 +29,31 @@ reads it. `skills/ho-tool-index-maintenance/` is now the only copy.
 
 ---
 
+## 2026-11-27 — copies inside skills are guarded
+
+### Refuse drift between hand-kept copies and their originals — kind: added
+
+The operating discipline and its rationale are copied into the personal-environment setup
+skill, and `LICENSE` into `ho-antagonist-review`, so that a skill installed alone carries
+them. `.githooks/check-copies` lists each pair and refuses a commit in which a copy differs
+from its original, printing the command that brings the copy into step. The pre-commit hook
+runs it, and `.github/workflows/check-copies.yml` runs it on every pull request. `AGENTS.md`
+says to edit the original, never the copy.
+
+---
+
+## 2026-11-26 — sessions are named for their document
+
+### Name each session for the document it works against — kind: changed
+
+The operating discipline's Bounded sessions section: at the start of planning mode the agent
+prints the rename command for the practitioner to run — in Claude Code,
+`/rename <project> · <doc> · <title>`, where `<doc>` is `ho-NN`, `kamae-N`, or `ho-NN · at-N`
+for an agent task. The Kamae 5 shape templates note that a ho's `title` ends the session
+name, so it stays short.
+
+---
+
 ## 2026-11-23 — changes are made in worktrees
 
 ### Keep the live main checkout clean — kind: added
