@@ -1,4 +1,4 @@
-# Ho Antagonist Review
+# Cross-agent antagonist review
 
 An evidence-based review skill for AI-assisted software development, with bounded reviews of individual work units and an independent review of the completed codebase.
 
@@ -32,9 +32,9 @@ Install or link the whole folder: copying only `SKILL.md` omits the review docum
 
 Prepare a project-specific copy of [the review context](assets/review-context.md). The skill version is pinned before the first dispatch, by the coordinator or, when there is none, by the reviewer, so later passes use the same rules; the [handoff guide](references/handoffs.md#pin-the-governing-instructions) says how. Identify the reviewed revision, requirements, owner rulings, permitted verification, report destination, and current pass number and ceiling. Supply previous reports for a follow-up, preserving the same cycle identity and counter.
 
-Use a fresh reviewer context when possible. Give that reviewer access to the repository and supporting evidence; if it also built the implementation, disclose that limitation. The skill does not create another agent or grant access on its own.
+Use a fresh reviewer context with no participation in or inherited conversation from the design and implementation deliberations. Confirm and record the actual model families before each pass. The reviewer must use a different family from every AI builder that materially contributed to the work in scope. Record `no AI builder` for human-only work and use a fresh, independent reviewer. Give the reviewer the requirements, decisions, repository, and supporting evidence. If reviewer eligibility cannot be confirmed, record a blocked preflight and leave the pass unspent. See [reviewer eligibility](SKILL.md#confirm-reviewer-eligibility).
 
-Example for Claude Code:
+Example for a fresh Claude reviewer in Claude Code after a GPT builder:
 
 ```text
 /ho-antagonist-review
@@ -42,7 +42,7 @@ Review the ho described in REVIEW_CONTEXT_PATH. This is pass 1 of 2.
 Write the report to REPORT_PATH. Do not modify implementation files.
 ```
 
-Example for Codex:
+Example for a fresh GPT reviewer in Codex after a Claude builder:
 
 ```text
 Use $ho-antagonist-review in final mode with REVIEW_CONTEXT_PATH.
@@ -95,7 +95,7 @@ The reference documents carry the operating rules; this README introduces their 
 
 The portable package consists of `SKILL.md`, `README.md`, `LICENSE`, and the complete `references/`, `assets/`, and `agents/` directories. Include every file under those paths for both publication and cycle snapshots. Development records in `notes/` and generated archives in `dist/` are outside this boundary; they are not governing instructions and need not travel to a reviewer.
 
-Publish those package paths at the root of an independent repository, or use `dist/ho-antagonist-review.zip`, whose top-level folder is `ho-antagonist-review/`. Keep all relative paths intact. Do not copy the whole development directory as a public distribution: the local notes include project-specific transcripts and evidence.
+Publish those package paths at the root of an independent repository, or generate `dist/ho-antagonist-review.zip` with `ho-antagonist-review/` as its top-level folder. Keep all relative paths intact. Do not copy the whole development directory as a public distribution: the local notes include project-specific transcripts and evidence.
 
 Maintain the package in Git and regenerate distributed copies from it. Notes and archive changes do not change the governing package version. The broader Ho System and development case studies are not installation dependencies.
 

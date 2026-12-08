@@ -1,4 +1,4 @@
 interface:
-  display_name: "Ho Antagonist Review"
-  short_description: "Bounded ho reviews and independent codebase analysis"
-  default_prompt: "Use $ho-antagonist-review to review this ho or completed codebase with the applicable brief and a declared two- or three-pass limit."
+  display_name: "Cross-agent antagonist review"
+  short_description: "Independent, cross-family antagonist review"
+  default_prompt: "Use $ho-antagonist-review to challenge this ho or completed codebase within a declared two- or three-pass limit. Confirm a fresh, independent context and, for AI-built work, a different model family from all AI builders in scope."

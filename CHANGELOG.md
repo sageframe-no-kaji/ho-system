@@ -19,6 +19,14 @@ where one exists (`merge-decisions D1`, a ho, etc.).
 
 ---
 
+## 2026-12-08 — cross-family antagonist review
+
+### Require a different model family for antagonist review — kind: changed
+
+The antagonist must use a fresh session and a different model family from the AI builder. The skill records both families before a review pass. This replaces the earlier preference for a different model and the Sonnet/Opus pairing in Verification Practices. The practitioner still chooses which build hos receive a review.
+
+---
+
 ## 2026-11-28 — one index-maintenance skill
 
 ### Drop the `.github/skills/` index-maintenance skill — kind: removed

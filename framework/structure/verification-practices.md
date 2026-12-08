@@ -160,7 +160,7 @@ This is not the same as asking "did you do it right?" (which always gets "yes").
 
 ### Layer 3: Cross-Agent Verification
 
-**What it is:** Using a different AI model (typically a more capable one) to evaluate the output of the coding agent, specifically checking whether the task was implemented correctly and completely.
+**What it is:** An antagonist in a fresh session tests the coding agent’s implementation against the agreed requirements. The reviewer must use a different model family from the builder, including on repair passes.
 
 **Why it matters:** This addresses a fundamental limitation of self-review: the same model that made an error may not catch it on re-examination. Its blind spots are consistent. A different model brings different strengths — particularly a model optimized for reasoning and evaluation rather than code generation.
 
@@ -190,14 +190,7 @@ _"Here is a task specification and the implementation produced by a coding agent
 
 **Model selection guidance:**
 
-The specific models will change over time, but the principle is stable: separate the execution model from the evaluation model, and choose the evaluation model for reasoning depth rather than speed.
-
-As of early 2026, an effective pairing is:
-
-- **Execution:** Claude Sonnet (fast, competent, follows specs well, good for agentic coding)
-- **Evaluation:** Claude Opus (deeper reasoning, better at catching subtle issues, better at assessing architectural fit)
-
-The evaluation model doesn't need to be "better" at coding. It needs to be better at _thinking about_ code — identifying whether an implementation truly satisfies intent, not just whether it compiles and passes tests.
+Choose a reviewer for its ability to challenge the implementation and identify evidence that would disprove a claim. Record the actual builder and reviewer model families before the review. For a Claude build, a GPT-family model in Codex can review. For a GPT-family build, a Claude model can review. Switching from Claude Sonnet to Claude Opus still leaves both roles in the Claude family. If a different-family reviewer is unavailable, record the review as pending.
 
 ### Layer 4: Human Architectural Review
 
@@ -386,7 +379,7 @@ Verification practices should be reflected in devlog entries. Not as a complianc
 
 In the devlog's "What Was Built" or "AI Collaboration Reflection" section:
 
-- **What verification was applied:** "Full lint pipeline clean (ruff, mypy), test suite passing (114 tests), cross-checked the state machine changes with Opus, reviewed architectural fit myself"
+- **What verification was applied:** "Full lint pipeline clean (ruff, mypy), test suite passing (114 tests), had Claude Opus cross-check the GPT-built state machine changes, reviewed architectural fit myself"
 - **What verification caught:** "mypy flagged a type mismatch in the new timeout parameter — was passing string instead of int. Self-review caught a missing edge case in the timeout logic. Cross-agent review flagged that the new state wasn't being tested. All issues fixed before commit."
 - **What was NOT verified and why:** "Skipped cross-agent verification on the CSS changes — low risk, no behavioral impact." (This is honest documentation, not a confession.)
 

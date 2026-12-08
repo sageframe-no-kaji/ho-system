@@ -20,7 +20,7 @@ Use available agent or session tools when authorized. Resolve an existing builde
 
 For automatic delivery and return routing, follow [agent-transport.md](agent-transport.md). Establish both directions under the owner's authorization once, then execute routine transitions within that scope without making the owner relay each prompt.
 
-Assign one coordinator to own the ledger. Before dispatching a review, check the recorded budget, target state, and absence of another active dispatch for that cycle/pass. Record the dispatch and recipient; after the assessment, record the consumed pass and outcome under the same identity. If contact is lost, reconcile the existing task and report before retrying; uncertainty does not permit a duplicate reviewer or a counter reset. Parallel inspection, if authorized, belongs to the same declared pass and must produce one consolidated assessment.
+Assign one coordinator to own the ledger. Before each review dispatch, check the recorded budget, target state, [reviewer eligibility](../SKILL.md#confirm-reviewer-eligibility), and absence of another active dispatch for that cycle/pass. Choose and confirm the actual reviewer model and fresh context rather than assuming the host or address establishes either. Check the builder families again if repairs changed who contributed. Record the dispatch and recipient; after the assessment, record the consumed pass and outcome under the same identity. If contact is lost, reconcile the existing task and report before retrying; uncertainty does not permit a duplicate reviewer or a counter reset. Parallel inspection, if authorized, belongs to the same declared pass and must produce one consolidated assessment. Anyone performing substantive antagonist review during that pass must satisfy the same eligibility requirements.
 
 ## Pin the governing instructions
 
@@ -37,7 +37,7 @@ Apply instruction changes mid-cycle only under an explicit owner ruling that rec
 
 ## Inputs that travel together
 
-The handoff references the pinned instructions, context, reviewed endpoint, report, and binding owner rulings. A follow-up also references the builder response and repair endpoint. Use recipient-accessible locations; for another machine, transfer a permitted copy and preserve relative layout where possible. If a referenced record must change during execution, identify the version the recipient should use rather than relying on its mutable filename. Keep credentials and unrelated private materials out of the packet.
+The handoff references the pinned instructions, context, reviewed endpoint, report, and binding owner rulings. A follow-up also references the builder response and repair endpoint. Give the reviewer this evidence through the packet without sharing or forking the original design or implementation conversation. Use recipient-accessible locations; for another machine, transfer a permitted copy and preserve relative layout where possible. If a referenced record must change during execution, identify the version the recipient should use rather than relying on its mutable filename. Keep credentials and unrelated private materials out of the packet.
 
 ## Prepare the repair handoff
 

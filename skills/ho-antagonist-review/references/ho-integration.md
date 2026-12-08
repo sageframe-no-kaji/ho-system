@@ -6,7 +6,7 @@ Antagonist review follows a build ho when the practitioner chooses it, and a sep
 
 Place a bounded antagonist review after each build ho the practitioner chose to review, and always place an independent whole-codebase review at the completed-system acceptance point. Where a project already uses `ho-NNx` review labels, preserve that convention; otherwise identify the review alongside its parent ho without inventing a new numbering system. Orientation or research hos are reviewed against their claims and deliverables when their acceptance requires review, rather than being given fictitious code or test requirements.
 
-State the pass ceiling the project uses and identify who can rule on a Return or incomplete evidence. The [cycle rules](cycle.md) define the default ceiling and its options, the separate final-review cycle, and what a report authorizes.
+State the pass ceiling the project uses and identify who can rule on a Return or incomplete evidence. Plan for a [fresh, eligible reviewer](../SKILL.md#confirm-reviewer-eligibility) for each pass. The [cycle rules](cycle.md) define the default ceiling and its options, the separate final-review cycle, and what a report authorizes.
 
 ## Kamae 5: prepare the review packet
 
@@ -30,7 +30,7 @@ Keep the original opening revision and record the previous reviewed endpoint for
 
 ## Acceptance and continuity
 
-Record build completion and review acceptance separately until both conditions required by the project are satisfied. The reviewer's assessment and the practitioner's acceptance stay distinct entries, as [cycle.md](cycle.md#assessment-and-workflow-state) defines.
+Record build completion and review acceptance separately until both conditions required by the project are satisfied. A blocked reviewer preflight leaves the required review pending. The reviewer's assessment and the practitioner's acceptance stay distinct entries, as [cycle.md](cycle.md#assessment-and-workflow-state) defines.
 
 The coordinator records the result in the existing build record and refreshes the project's State Memory and status roster according to its normal close discipline. The report-only antagonist does not acquire permission to edit those files merely because they exist. Where review is required for acceptance, per-ho authoring must not mark the ho accepted solely because its implementation finished.
 

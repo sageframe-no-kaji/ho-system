@@ -5,6 +5,7 @@
 - Governing instructions: [version record and accessible pinned SKILL.md]:
 - Instruction comparison: [time, recorded version, source compared, match/drift, version to use]:
 - Context and authorization record: [path and relevant section/revision]:
+- Reviewer eligibility for a review handoff: [reference to the recorded model families and fresh, independent context]:
 - Latest report: [path]:
 - Builder response and evidence, when applicable: [paths]:
 - Work location and endpoints: [repository/worktree; reviewed, previous, and repaired state as applicable]:
