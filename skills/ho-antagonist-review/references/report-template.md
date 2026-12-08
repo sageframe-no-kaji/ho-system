@@ -14,7 +14,8 @@ Governing instructions: pinned commit/subdirectory or snapshot/manifest
 Original scope: opening-to-current range for a ho; inventory for a final review
 This pass: full review / repair range and affected boundaries
 Requirements and owner decisions: exact documents and relevant revisions
-Independence: fresh reviewer / shared builder context, with limitation
+Independence: fresh reviewer context independent of design and implementation deliberations; how established
+Model families: confirmed reviewer family and builder families in scope, with sources; record `no AI builder` where applicable
 
 ## Findings
 
@@ -66,6 +67,10 @@ Handoff status: prepared / dispatched by authorized coordinator / awaiting owner
 Link to the separate pass-N-handoff.md beside this report, written as
 handoffs.md defines. Do not embed its contents or the dispatch prompt here.
 ```
+
+## Blocked preflight
+
+If reviewer eligibility cannot be confirmed, record the cycle, endpoint, intended pass, reasons it is blocked, and remaining budget in the context or ledger. Record the prerequisite for retrying under the [cycle rules](cycle.md#count-passes-and-execution-honestly). Leave the pass unspent and issue no Pass, Return, or Incomplete assessment.
 
 ## Builder response
 

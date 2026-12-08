@@ -2,6 +2,8 @@
 
 The reviewer determines whether the implementation meets the intended requirements and whether its evidence supports its claims. Review for defects and consequential complexity, with severity based on the effect of the problem. The owner decides disputed intent, acceptable residual risk, and changes to established architecture.
 
+Form your own account of the implementation from primary evidence. For material claims in the design, builder response, and verification record, look for a reachable case that would falsify the claim or expose a test that can pass despite incorrect behavior. Follow that case through the affected boundaries, and check it by inspection or authorized execution. Retain a finding only to the extent the evidence supports it. An active challenge can end with zero findings.
+
 ## Authority and interpretation
 
 Apply current user instructions, binding project constraints, explicit owner decisions, the unit's requirements, and then implementation guidance. An owner amendment must identify what it supersedes; a builder's reflection or assertion does not amend a requirement. When turning conversation into acceptance criteria, preserve route, platform, timing, and exception qualifiers. Identify the source as an owner instruction, an accepted proposal, or an inference; seek a ruling only where an unresolved inference changes acceptance. Where documents conflict and the precedence is unclear, report the conflict rather than selecting whichever reading produces a defect.

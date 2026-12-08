@@ -21,7 +21,10 @@ Complete this packet from project evidence before a review. These are configurat
 
 - Active role: reviewer / builder / coordinator
 - Coordinator and ledger owner:
-- Builder and reviewer identities; host/session identifiers when available:
+- Builder identities and actual model families for material AI contributions in scope, including current repairs; source of confirmation, or `no AI builder`:
+- Reviewer identity, actual model family and source of confirmation; host/session identifier when available:
+- Reviewer context: fresh session and independent of design/implementation deliberations; how established:
+- Reviewer eligibility for this pass: confirmed / preflight blocked, with reason:
 - Governing instructions: verified Git commit/repository/subdirectory or recoverable snapshot and file-hash manifest:
 - Accessible pinned SKILL.md and complete portable package location (README distribution boundary; no notes/dist):
 - Instruction version by prior pass/handoff, with any known recovery gap:
@@ -66,7 +69,6 @@ Complete this packet from project evidence before a review. These are configurat
 - Manual or external evidence required for acceptance:
 - Prior evidence eligible for reuse, with revision and logs:
 - Investigation time budget, if the owner has set one:
-- Reviewer independence: fresh context / shared builder context disclosed
 
 ## Cycle state
 
