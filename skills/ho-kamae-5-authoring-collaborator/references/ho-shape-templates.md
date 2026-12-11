@@ -31,7 +31,7 @@ created: YYYY-MM-DD
 status: draft
 type: ho-document
 project: <project>
-ho: <NN>
+ho: "<NN>"
 kamae: 5
 shape: orientation
 builds-on:
@@ -115,7 +115,7 @@ created: YYYY-MM-DD
 status: draft
 type: ho-document
 project: <project>
-ho: <NN>
+ho: "<NN>"
 kamae: 5
 shape: ha
 builds-on:
@@ -234,7 +234,7 @@ created: YYYY-MM-DD
 status: draft
 type: ho-document
 project: <project>
-ho: <NN>
+ho: "<NN>"
 kamae: 5
 shape: ri
 builds-on:
@@ -350,7 +350,7 @@ All shapes share the frontmatter shape. Required fields:
 - `status` — `draft` (most of life) → `complete` (after Reflect filled in for ha, after Results for ri, after authoring for orientation)
 - `type` — always `ho-document`
 - `project` — slug
-- `ho` — number, zero-padded for ho-00 (`00`, not `0`)
+- `ho` — use the exact K4 address as a quoted string (e.g. `"00"`, `"07.1"`), taken from the roadmap field or, for an existing legacy plan, its ho entry.
 - `kamae` — always `5` (per-ho documents are Kamae 5)
 - `shape` — `orientation`, `ha`, `ri`, or `shu`
 - `title` — the ho's headline (the work, not the lesson). It also ends the session name (`<project> · ho-NN · <title>`, per the operating discipline's Bounded sessions), so keep it short — a few words

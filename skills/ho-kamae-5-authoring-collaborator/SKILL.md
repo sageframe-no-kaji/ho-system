@@ -196,6 +196,8 @@ If no decomposition: the Execute phase is a single agent conversation framed by 
 
 Write the per-ho document at `ho-process/hos/ho-NN-<slug>.md`. Slug is short and descriptive (e.g., `ho-00-orientation.md`, `ho-01-schema-and-parser.md`).
 
+Copy the exact `ho` identifier into K5 as a quoted string. For a ho already planned in a legacy K4 without a roadmap field, use its existing address and flag any ambiguity for the practitioner. If authoring adds a ho or splits one, follow the K4 collaborator's Update Mode in the same change, including its adaptation step for a legacy K4 (Kamae project framing §2.4).
+
 Every authored ho carries `title` (the ho's headline — the work, not the lesson) and `description` (one sentence stating what the ho is) in its frontmatter. Both are required (see `references/ho-shape-templates.md` §Frontmatter Conventions); the ho-status roster reads them, so they are machine-facing fields, not prose to scrape.
 
 For each agreed child, write the spec and bind it to the parent as directed in the Ho rider. Check each spec against Dandori’s format checklist with the rider applied.
@@ -232,7 +234,7 @@ Don't rewrite sections that are still right. Don't replace content the practitio
 
 ### 4. If splitting — produce children.
 
-If the ho's scope grew enough to warrant splitting (ho-7 → ho-7.1 + ho-7.2), produce the child documents and update the original to point at them. Don't delete the original; the historical record matters.
+If the ho's scope grew enough to warrant splitting (ho-7 → ho-7.1 + ho-7.2), produce the child documents and update the original to point at them. Follow K4 Update Mode in the same change to record the split and its tree (§2.4). Don't delete the original; the historical record matters.
 
 ### 5. If filling in Reflect — be specific.
 
@@ -264,7 +266,7 @@ These are non-negotiable. The skill does not produce them regardless of what's a
 
 ## What's Out of Scope for This Skill
 
-- **Ho-overview revision.** If the per-ho work reveals the overview is wrong, flag it; don't edit. Revision is `ho-kamae-4-overview-collaborator`'s territory.
+- **Ho-overview revision.** For an agreed addition or split, apply `ho-kamae-4-overview-collaborator` Update Mode as part of the same change. Refer other overview revisions to that collaborator.
 - **System design or architecture revision.** Same — flag if needed; redirect to the right Kamae authoring skill.
 - **Project-setup work.** If the scaffold isn't in place, redirect to `ho-setup-project-environment-collaborator`. Don't do project-setup work inside this skill.
 - **Skill design.** If the practitioner is building a new Ho System skill (not authoring a ho document), this is not the right skill — that's `skill-creator` or its successor.
