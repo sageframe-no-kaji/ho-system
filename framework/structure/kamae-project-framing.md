@@ -189,7 +189,9 @@ The Ho Overview should define:
 
 **Roadmap.** In K4's YAML frontmatter, `roadmap` lists each designed ho once, in planned order, including hos awaiting a K5. Each entry has `ho` (the exact identifier as a quoted string, e.g. `"07.1"`), `title`, and `phase` (the phase name). K5 uses the same quoted identifier. The Markdown body carries the design discussion.
 
-When a planned ho is added or split, update the roadmap in the same change. Retain the split parent's address and identify its children in the body. Keep abandoned addresses in the list. If a ho is abandoned before it has a K5, add `disposition: abandoned` to its entry. K5 owns execution status, agent tasks, and commit ranges. K6 owns `NEXT`. Opening or closing a ho requires no edit to `roadmap`.
+When a planned ho is added or split, update the roadmap in the same change. Keep the parent entry and give each child a `parent` field containing its immediate parent's exact quoted `ho` identifier. The entries stay in one ordered list. Present the split as a tree in the body, following those links. When the children take over all the parent's work, mark the parent `disposition: split`. It remains visible as their parent and contributes no separate upcoming ho. If the parent retains work of its own, leave its disposition unset. For work dropped before K5, keep its address and mark it `disposition: abandoned`.
+
+K5 owns execution status, agent tasks, and commit ranges. K6 owns `NEXT`. Opening or closing a ho requires no edit to `roadmap`.
 
 The Ho Overview welcomes the System Design's first-pass ho sequence and deferred-decisions table as starting material. It is not beholden to them: the two documents serve different purposes and evolve at different speeds, and do not need to mirror each other. Decisions deferred from the System Design are rendered **inline with the ho that resolves them**, not as a master table — when the practitioner is reading or executing a given ho, the decisions that ho is supposed to resolve are visible in that ho's section. Anything that doesn't tie to a specific v1 ho — visual identity, post-v1 features — is enumerated at the end of the Ho Overview under "Other deferred decisions."
 
@@ -232,7 +234,7 @@ The artifacts live in a per-repo **`metadata/` zone at the repo root** — the h
 }
 ```
 
-The canonical per-ho field is a single `state` enum — `planned` (named in the overview, no document yet) · `drafted` (document exists, work unfinished) · `complete` · `superseded` · `retired` (dead number, no work lands here) — mapping ho frontmatter `status:` plus the two overview-derived cases (planned/retired). `summary` is the light two-number block the keisaku cache reads; the full roster stays in this file.
+The roster's per-ho field is a single `state` enum — `planned` (designed work awaiting K5) · `drafted` (document exists, work unfinished) · `complete` · `superseded` · `retired` (dead number, no work lands here) derived from K5 frontmatter when present. For an entry without K5, `disposition: split` maps to `superseded`, `disposition: abandoned` to `retired`, and an omitted disposition to `planned`. The tree labels a split parent **split** and shows its children in roadmap order. `summary` is the light two-number block the keisaku cache reads; the full roster stays in this file.
 
 `ho-status.md` is the glance: grouped by the overview's phases with release tags in the phase headers, one row per ho — `Ho | Title | What it is | Doc | Done | Completed | Notes`, where `Doc` (is the Kamae-5 document drafted) and `Done` (is the work complete) are ✅/❌/— glyphs derived from `state`. A `GENERATED — do not hand-edit` header names the sources; a footer records the last refresh.
 

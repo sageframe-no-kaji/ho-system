@@ -211,7 +211,7 @@ Present the file. Note anything from the seed, system design, or README that did
 
 Detect the existing overview and any per-ho dandori specs already authored — read from context first, then the file tree, then ask. The state of the build is partly in the overview and partly in what the per-ho dandori specs have actually committed to. See "Dandori Intake Discipline" above.
 
-When adapting an overview that lacks a roadmap, preserve its prose. Carry over the hos it actually plans, including those without K5 documents, and retain abandoned addresses. Leave hypothetical splits in the discussion until adopted. Preserve identifiers exactly, including distinct existing spellings such as `"07.1"` and `"07.10"`. Flag numbering conflicts and unclear identifiers, titles, or phase assignments for the practitioner. Use the framework's numbering rules for new addresses.
+When adapting an overview that lacks a roadmap, preserve its prose. Carry over the hos it actually plans, including those without K5 documents, and retain abandoned addresses. Leave hypothetical splits in the discussion until adopted. Preserve identifiers exactly, including distinct existing spellings such as `"07.1"` and `"07.10"`. Recover parent links from documented splits. Flag unclear parentage, numbering conflicts, or unclear identifiers, titles, or phase assignments for the practitioner. Use the framework's numbering rules for new addresses.
 
 ### 2. Read the change driver.
 
@@ -219,7 +219,7 @@ A ho turned out larger than expected. A new requirement surfaced. A decision res
 
 ### 3. Classify the change.
 
-- **Split** — a ho is too large; it becomes ho-N.1 and ho-N.2 (or more). Update the sequence; mark the original ho as split with a note. Keep the assigned addresses.
+- **Split** — a ho is too large; it becomes ho-N.1 and ho-N.2 (or more). Keep the assigned addresses. Give each child a quoted `parent` link and show the tree in the body. Mark the parent `disposition: split` when the children take over all its work. Leave the disposition unset when the parent still has work.
 - **Insert** — new work surfaced that wasn't in the original sequence. Insert as a decimal between existing hos (ho-3.5 between ho-3 and ho-4). Mark the insertion's reason in the overview.
 - **Reorder** — the planned order is wrong; some ho needs to come before another. Reorder; flag if the change implies dependency revisions.
 - **Scope shift** — a ho's scope changed. Update the in-scope, out-of-scope, and decisions sections.
@@ -238,6 +238,7 @@ If the change affected sequence, dependencies, or phase boundaries, regenerate t
 
 Before declaring the update ready:
 
+- [ ] **Roadmap matches the revised plan.** Check the identifiers, order, titles, phases, and the links and dispositions shown in each split tree.
 - [ ] **Change applied minimally.** Untouched sections still read as before; no incidental rewrites.
 - [ ] **Dependency diagram regenerated** if sequence, dependencies, or phase boundaries shifted.
 - [ ] **Resolved decisions updated in place, not removed.** Their resolution is now visible so future readers see the history.
@@ -270,10 +271,19 @@ roadmap:
   - ho: "00"
     title: "Project setup"
     phase: "Foundation"
-  - ho: "07.1"
+  - ho: "01"
+    title: "Build the workspace"
+    phase: "The workspace"
+    disposition: split
+  - ho: "01.1"
+    parent: "01"
+    title: "Project list"
+    phase: "The workspace"
+  - ho: "01.2"
+    parent: "01"
     title: "Project detail pane"
     phase: "The workspace"
-  # Repeat for each designed ho in the phase sequence below.
+  # Replace the sample entries with the project's designed hos.
 ---
 
 # [Project] — Ho Overview
@@ -290,7 +300,7 @@ roadmap:
 | Phase | Hos | What it produces |
 |---|---|---|
 | 0. Foundation | ho-00 | ... |
-| 1. The workspace | ho-07.1 | ... |
+| 1. The workspace | ho-01, ho-01.1, ho-01.2 | ... |
 | ... | ... | ... |
 
 ## Phase 0 — Foundation
@@ -325,8 +335,19 @@ roadmap:
 
 *Release on phase complete: v0.Y*
 
-### ho-07.1 — Project detail pane
-[same structure]
+### ho-01 — Build the workspace
+
+The two children carry out the workspace build.
+
+    01  Build the workspace (split)
+    ├── 01.1  Project list
+    └── 01.2  Project detail pane
+
+### ho-01.1 — Project list
+[same structure as ho-00]
+
+### ho-01.2 — Project detail pane
+[same structure as ho-00]
 
 [... continues through all phases ...]
 

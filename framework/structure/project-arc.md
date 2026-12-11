@@ -222,26 +222,26 @@ The shu-ha-ri wave tells the facilitator (or self-directed learner) when to tigh
 
 ## 5. The Ho Overview as Arc Document
 
-The Ho Overview (Ho 00) is the arc's governing document. It's produced during Kamae and updated as the arc unfolds.
+The Ho Overview (K4) records the arc. Its frontmatter follows the [roadmap convention in §2.4](kamae-project-framing.md#24-ho-overview). The body explains the plan.
 
 ### 5.1 What It Contains
 
-At minimum:
+The body of a learner's overview can include:
 
 ```markdown
-# Ho 00: [Project Name] — Ho Overview
+# [Project Name] — Ho Overview
 
 ## Project Summary
 [Brief: what are we building and why]
 
 ## Ho Sequence
 
-| Ho | Title | Phase | Stage | Dependencies | Status |
-|---|---|---|---|---|---|
-| 0.5 | Tool Mastery | Orientation | Shu | — | ✅ |
-| 01 | Project Setup | Foundation | Shu | 0.5 | ✅ |
-| 02 | Core Detection | Foundation | Shu | 01 | ✅ |
-| ... | ... | ... | ... | ... | ... |
+| Ho | Title | Phase | Stage | Dependencies |
+|---|---|---|---|---|
+| 0.5 | Tool Mastery | Orientation | Shu | — |
+| 01 | Project Setup | Foundation | Shu | 0.5 |
+| 02 | Core Detection | Foundation | Shu | 01 |
+| ... | ... | ... | ... | ... |
 
 ## Phase Map
 [Which hos belong to which phase, and why]
@@ -257,9 +257,9 @@ At minimum:
 
 The Ho Overview is a living document. As the arc progresses:
 
-- **Emergent hos get added.** When Ho 05 branches into 05.5, 05.6, and 05.7, those appear in the overview with their actual stage and status.
+- **Emergent hos get added.** When Ho 05 branches into 05.5, 05.6, and 05.7, add them to the K4 roadmap in the same change and show the branches in the body. Each ho's K5 records execution status.
 - **Stage assignments get corrected.** A ho planned as shu might turn out to be ha once the learner reaches it. Update the table.
-- **Deferred work gets noted.** When planned Hos 08–11 aren't reached, mark them as deferred with a note on why and whether they're still relevant.
+- **Deferred work gets noted.** When planned Hos 08–11 aren't reached, explain the deferral in the body and record whether they are still planned.
 - **The phase map gets annotated.** "Construction was 2x longer than planned because deployment revealed architectural issues" is valuable information for the next arc.
 
 The final state of the Ho Overview is a complete record of the project's development arc — planned, actual, and annotated.
