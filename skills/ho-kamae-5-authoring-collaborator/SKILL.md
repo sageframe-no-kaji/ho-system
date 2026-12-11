@@ -196,6 +196,8 @@ If no decomposition: the Execute phase is a single agent conversation framed by 
 
 Write the per-ho document at `ho-process/hos/ho-NN-<slug>.md`. Slug is short and descriptive (e.g., `ho-00-orientation.md`, `ho-01-schema-and-parser.md`).
 
+Copy the exact quoted `ho` identifier from its K4 roadmap entry. If authoring introduces a new ho, add it to K4 in the same change (Kamae project framing §2.4).
+
 Every authored ho carries `title` (the ho's headline — the work, not the lesson) and `description` (one sentence stating what the ho is) in its frontmatter. Both are required (see `references/ho-shape-templates.md` §Frontmatter Conventions); the ho-status roster reads them, so they are machine-facing fields, not prose to scrape.
 
 For each agreed child, write the spec and bind it to the parent as directed in the Ho rider. Check each spec against Dandori’s format checklist with the rider applied.
@@ -232,7 +234,7 @@ Don't rewrite sections that are still right. Don't replace content the practitio
 
 ### 4. If splitting — produce children.
 
-If the ho's scope grew enough to warrant splitting (ho-7 → ho-7.1 + ho-7.2), produce the child documents and update the original to point at them. Don't delete the original; the historical record matters.
+If the ho's scope grew enough to warrant splitting (ho-7 → ho-7.1 + ho-7.2), produce the child documents and update the original to point at them. Record the split in the K4 roadmap in the same change (§2.4). Don't delete the original; the historical record matters.
 
 ### 5. If filling in Reflect — be specific.
 

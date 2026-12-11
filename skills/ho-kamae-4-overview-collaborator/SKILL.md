@@ -164,7 +164,7 @@ A visual diagram (ASCII) showing the phase structure, the ho sequence, replan ch
 
 ### 9. Add the build-record tail.
 
-The overview ends with a `## Build record` section header — empty at authoring time, append-only thereafter. The overview above it is a *forward* plan (living-continuous — statuses flip, hos insert); the build record below it is the *cold*, append-only ledger of what actually happened. This is the practitioner-facing half of cross-session continuity — the human's progress ledger, against the agent's private hot State Memory (K6). See `framework/structure/kamae-project-framing.md` §2.4 and `framework/structure/cross-session-continuity.md` §8.
+The overview ends with a `## Build record` section header — empty at authoring time, append-only thereafter. The overview above it is a *forward* plan (living-continuous — hos split or are inserted); the build record below it is the *cold*, append-only ledger of what actually happened. This is the practitioner-facing half of cross-session continuity — the human's progress ledger, against the agent's private hot State Memory (K6). See `framework/structure/kamae-project-framing.md` §2.4 and `framework/structure/cross-session-continuity.md` §8.
 
 When you generate the overview, add the section header and one line explaining the rule, so the convention is legible to whoever appends the first entry:
 
@@ -183,7 +183,7 @@ Use the structure below. Keep frontmatter (this is an internal working document;
 
 Before declaring the overview ready, verify against this checklist. This is the same pre-flight discipline `dandori` runs against an agent task spec — applied here to the overview document.
 
-- [ ] **Frontmatter complete** — kamae chain, builds-on, status.
+- [ ] **Frontmatter complete** — Kamae chain, builds-on, status, and one `roadmap` list. Check that each designed ho appears once in planned order, with its quoted identifier, title, and phase as specified in Kamae project framing §2.4.
 - [ ] **ho-00 present.** Every project gets a project-setup ho.
 - [ ] **Phases identified before hos.** A phase paragraph for each phase, 50–100 words, present tense, practitioner's voice, no jargon.
 - [ ] **Each ho has a narrative** (3–5 sentences, plain English) before any structured fields.
@@ -211,13 +211,15 @@ Present the file. Note anything from the seed, system design, or README that did
 
 Detect the existing overview and any per-ho dandori specs already authored — read from context first, then the file tree, then ask. The state of the build is partly in the overview and partly in what the per-ho dandori specs have actually committed to. See "Dandori Intake Discipline" above.
 
+When adapting an overview that lacks a roadmap, preserve its prose. Carry over the hos it actually plans, including those without K5 documents, and retain abandoned addresses. Leave hypothetical splits in the discussion until adopted. Preserve identifiers exactly, including distinct existing spellings such as `"07.1"` and `"07.10"`. Flag numbering conflicts and unclear identifiers, titles, or phase assignments for the practitioner. Use the framework's numbering rules for new addresses.
+
 ### 2. Read the change driver.
 
 A ho turned out larger than expected. A new requirement surfaced. A decision resolved differently than anticipated. A dandori session surfaced an architectural surprise (rule 4 of dandori's kokoroe — halt and surface). The driver tells you what kind of update is needed.
 
 ### 3. Classify the change.
 
-- **Split** — a ho is too large; it becomes ho-N.1 and ho-N.2 (or more). Update the sequence; mark the original ho as split with a note. Renumber subsequent hos only if necessary (the decimal scheme usually avoids this).
+- **Split** — a ho is too large; it becomes ho-N.1 and ho-N.2 (or more). Update the sequence; mark the original ho as split with a note. Keep the assigned addresses.
 - **Insert** — new work surfaced that wasn't in the original sequence. Insert as a decimal between existing hos (ho-3.5 between ho-3 and ho-4). Mark the insertion's reason in the overview.
 - **Reorder** — the planned order is wrong; some ho needs to come before another. Reorder; flag if the change implies dependency revisions.
 - **Scope shift** — a ho's scope changed. Update the in-scope, out-of-scope, and decisions sections.
@@ -226,7 +228,7 @@ A ho turned out larger than expected. A new requirement surfaced. A decision res
 
 ### 4. Apply the change minimally.
 
-Update only what the change requires. Do not rewrite untouched sections. The overview is a living document; small frequent updates beat large rare ones.
+When a ho is added or split, update the frontmatter roadmap in the same change. Keep its titles, phases, and order aligned with the plan. Mark an address abandoned before K5 with `disposition: abandoned`. Opening, closing, or advancing work within a ho leaves the roadmap alone. Update only what the change requires. Do not rewrite untouched sections. The overview is a living document; small frequent updates beat large rare ones.
 
 ### 5. Update the dependency diagram.
 
@@ -263,7 +265,15 @@ In update mode, the existing file may use an older convention (`ho-overview.md`,
 
 ```
 ---
-[frontmatter — kamae chain, builds-on, status]
+# Keep the project's Kamae chain, builds-on, and document status fields here.
+roadmap:
+  - ho: "00"
+    title: "Project setup"
+    phase: "Foundation"
+  - ho: "07.1"
+    title: "Project detail pane"
+    phase: "The workspace"
+  # Repeat for each designed ho in the phase sequence below.
 ---
 
 # [Project] — Ho Overview
@@ -279,17 +289,17 @@ In update mode, the existing file may use an older convention (`ho-overview.md`,
 
 | Phase | Hos | What it produces |
 |---|---|---|
-| 0. ... | ho-00 | ... |
-| 1. ... | ho-01, ho-02 | ... |
+| 0. Foundation | ho-00 | ... |
+| 1. The workspace | ho-07.1 | ... |
 | ... | ... | ... |
 
-## Phase 0 — [Name]
+## Phase 0 — Foundation
 
 [50–100 word phase paragraph]
 
 *Release on phase complete: v0.X*
 
-### ho-00 — [Title]
+### ho-00 — Project setup
 
 [3–5 sentence ho narrative in plain English]
 
@@ -309,16 +319,13 @@ In update mode, the existing file may use an older convention (`ho-overview.md`,
 
 **Possible split:** [if this ho is a candidate to split]
 
-## Phase 1 — [Name]
+## Phase 1 — The workspace
 
 [Phase paragraph]
 
 *Release on phase complete: v0.Y*
 
-### ho-01 — [Title]
-[same structure]
-
-### ho-02 — [Title]
+### ho-07.1 — Project detail pane
 [same structure]
 
 [... continues through all phases ...]
