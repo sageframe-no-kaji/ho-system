@@ -9,12 +9,10 @@
       "hero": "Architectural authority held. Implementation partnered.",
       "importance": 9,
       "featured": true,
-      "group": "methodology",
       "themes": [
         "craft",
         "agency"
       ],
-      "sort_order_within_group": 10,
       "tags": [
         "methodology",
         "published",
@@ -84,7 +82,9 @@
           ]
         },
         "contract_issues": []
-      }
+      },
+      "door": "method",
+      "sort_order_within_door": 10
     }
   ]
 }
