@@ -34,7 +34,9 @@ repos:
     hooks:
       - id: mypy
         args: [--config-file=pyproject.toml]
-        additional_dependencies:
+        # Must stay a list: with only comments under the key, YAML reads null and
+        # pre-commit refuses the config ("Expected array but got 'NoneType'").
+        additional_dependencies: []
           # Add type stubs for runtime dependencies that need them.
           # Examples:
           # - types-requests
