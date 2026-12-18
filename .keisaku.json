@@ -7,12 +7,14 @@
       "native_script": "歩",
       "native_translation": "Step",
       "hero": "Architectural authority held. Implementation partnered.",
-      "importance": 9,
+      "importance": 10,
       "featured": true,
+      "door": "method",
       "themes": [
         "craft",
         "agency"
       ],
+      "sort_order_within_door": 10,
       "tags": [
         "methodology",
         "published",
@@ -47,7 +49,7 @@
         }
       ],
       "created": "2026-01-01",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-10",
       "conceived": "2025-12-12",
       "short_description": "A published open methodology for human-AI collaborative software development in which the practitioner keeps full architectural authority and uses AI as an implementation partner.",
       "substantive_description": [
@@ -60,7 +62,7 @@
       "availability": "published",
       "usage": "others",
       "_keisaku": {
-        "generated_at": "2026-12-09T05:15:10",
+        "generated_at": "2026-12-11T05:15:10",
         "generator_version": "1",
         "sources": {
           "readme": "README.md",
@@ -82,9 +84,7 @@
           ]
         },
         "contract_issues": []
-      },
-      "door": "method",
-      "sort_order_within_door": 10
+      }
     }
   ]
 }
